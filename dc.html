@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Digital Signal Visualizer</title>
+<link rel="stylesheet" href="dc.css">
+</head>
+
+<body>
+
+<h1>Digital Signal Visualizer</h1>
+
+<label>Enter Binary Data:</label>
+<input type="text" id="binaryInput" placeholder="10101">
+
+<br><br>
+
+<label>Select Modulation:</label>
+
+<select id="modulation">
+<option value="ask">ASK</option>
+<option value="fsk">FSK</option>
+<option value="psk">PSK</option>
+</select>
+
+<br><br>
+
+<button onclick="generateSignal()">Generate Signal</button>
+
+<canvas id="signalChart" width="600" height="300"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
